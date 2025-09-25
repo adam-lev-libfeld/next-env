@@ -8,7 +8,8 @@ function webserver_cleanup {
 
 function run_nextdaemon {
   # ask the user if they want to continue with default cfg file
-  read -p "Do you want to continue with the default cfg file? (y/n): " choice
+  read -p "Do you want to continue with the default cfg file? (Y/n): " choice
+  choice=${choice:-Y}
   case "$choice" in
       y|Y ) 
           echo "Continuing with default cfg file..."
